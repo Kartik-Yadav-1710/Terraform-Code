@@ -1,5 +1,11 @@
 # Terraform directories
 **/.terraform/
+**/terraform_file/custom_terra_key
+**/terraform_file/custom_terra_key.pub
+**/data_source/terra-key
+**/data_source/terra-key.pub
+**/terraform-practice/terra-key
+**/terraform-practice/terra-key.pub
 
 # Terraform state files
 *.tfstate
