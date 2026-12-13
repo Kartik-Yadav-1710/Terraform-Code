@@ -1,0 +1,1 @@
+#Data Source Concept applied in ec2.tf and Variables.tf files.
